@@ -1,4 +1,4 @@
-- 👋 Hi, I’m SAndesh Thapa (MERN stack developer)
+- 👋 Hi, I’m Sandesh Thapa (frontend developer)
 - 👀 I’m interested in web development 
 - 🌱 I’m currently learning nodejs express and mongoDB and Advanced Reactjs 
 - 💞️ I’m looking to collaborate with anyone 
