@@ -1,10 +1,8 @@
-- 👋 Hi, I’m Sandesh Thapa (frontend developer)
-- 👀 I’m interested in web development 
-- 🌱 I’m currently learning nodejs express and mongoDB and Advanced Reactjs 
-- 💞️ I’m looking to collaborate with anyone 
-- 📫 How to reach me suman.sandes@gmail.com
+# Hi, I'm Sandesh Thapa
 
-<!---
-sandeshthapa07/sandeshthapa07 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Senior Frontend Engineer in Kathmandu, Nepal. I build AI-powered SaaS products with React, Next.js and TypeScript.
+
+- 🌐 Portfolio and case studies: [thapa-sandesh.com.np](https://thapa-sandesh.com.np)
+- ✍️ Writing: [thapa-sandesh.com.np/writing](https://thapa-sandesh.com.np/writing)
+- 📦 [nepali-day-picker](https://github.com/sandeshthapa07/nepali-day-picker): Bikram Sambat dates and a BS calendar for react-day-picker and shadcn/ui
+- 📫 suman.sandes@gmail.com
